@@ -1,0 +1,19 @@
+# property-catalog-watch-python
+
+> A typed Python service for competitor listing checks and scheduled property catalog reviews.
+
+## What this repository proves
+
+User outcome: A typed request boundary and tested notification decision for a property catalog workflow.
+Use case: property catalog monitoring
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: web.search, web.scrape, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_property_watch.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
